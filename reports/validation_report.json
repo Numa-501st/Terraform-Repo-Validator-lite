@@ -1,0 +1,25 @@
+[
+    {
+        "check": "Backend Configuration",
+        "status": "PASS",
+        "message": "Backend configuration found"
+    },
+    {
+        "check": "Required Tags",
+        "status": "PASS",
+        "message": "Required tags found"
+    },
+    {
+        "check": "Naming Convention",
+        "status": "PASS",
+        "message": "All bucket names are valid"
+    },
+    {
+        "check": "Hardcoded Secrets",
+        "status": "WARNING",
+        "message": "Potential hardcoded secrets detected",
+        "files": [
+            "terraform-samples/demo-repo/secret.tf"
+        ]
+    }
+]
